@@ -1,10 +1,10 @@
-# Air Keyboard ⌨️💨
+# Air Keyboard 
 
 An interactive computer vision application that allows users to type on a virtual "air keyboard" using hand gestures captured by a webcam. Powered by OpenCV and MediaPipe, this project tracks hand landmarks in real time to detect key presses and streamline hands-free text input.
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 - **Real-Time Hand Tracking:** Utilizes MediaPipe's robust hand tracking model to detect fingers and landmarks effortlessly.
 - **Virtual On-Screen Keyboard:** Overlay keyboard layout displayed directly on the live camera feed.
@@ -14,7 +14,7 @@ An interactive computer vision application that allows users to type on a virtua
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Python 3.8+**
 - **OpenCV (`opencv-python`):** For real-time video processing and visual UI overlay.
@@ -24,7 +24,7 @@ An interactive computer vision application that allows users to type on a virtua
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -55,7 +55,7 @@ python --version
 
 ---
 
-## 💻 Usage
+## Usage
 
 Run the main application script:
 
@@ -66,32 +66,6 @@ python main.py
 ### How to Operate:
 1. Ensure your webcam is connected and well-lit.
 2. Hover your **Index Finger** over any key on the on-screen keyboard.
-3. Bring your **Index Finger** and **Thumb** together (pinch gesture) or bring your finger closer to the camera to register a key press.
-4. Use the designated **Space** and **Delete** keys to manage spaces and erase characters.
-5. Press `q` or `ESC` on your hardware keyboard to close the application.
+3. Use the designated **Space**, **Back" and **Clear** keys to manage spaces and erase characters.
+4. Press `q` or `ESC` on your hardware keyboard to close the application.
 
----
-
-## 📁 Project Structure
-
-```text
-air-keyboard/
-│
-├── main.py              # Main application loop and gesture detection
-├── keyboard_layout.py   # Keyboard UI construction and key layout definitions
-├── hand_tracker.py      # MediaPipe hand tracking utility wrapper
-├── requirements.txt     # List of dependencies
-└── README.md            # Project documentation
-```
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to open an issue or submit a pull request if you'd like to add new features, support standard layouts (AZERTY, DVORAK), or improve gesture detection logic.
-
----
-
-## 📜 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
